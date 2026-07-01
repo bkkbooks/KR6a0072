@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6a0072/v1
+canonical_location: https://kanripo.org/bkk/KR6a0072/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 三歸五戒慈心厭離功德經
+  identifiers:
+    alt_id:
+    - T01n0072
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0072.xml
+    old_id: T01n0072
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0072_000.yaml, hash: 'sha256:530c51ec05efaece410556c64b36a5e1e740505461953a616fa69bca4937cd83'}
+  - {seq: 1, filename: KR6a0072_001.yaml, hash: 'sha256:f2b5c228d49d015e5aaf20835c86d8adce6e1520694153f46d7b7955213fe6e3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6a0072_001.markers.yaml, hash: 'sha256:2e903e1cdf2d5e9f70641af15054ddbc45ac45834ffeae07a9d771f4da3c45e5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0072_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 339
+  label: 佛說三歸五戒慈心厭離功德經
+  type: juan
+  level: 1
+hash: sha256:ea5b1f9332b79b70da9126f10a5608a83f9449b465c37c4e30bdc45200aacb78
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

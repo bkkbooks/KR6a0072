@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0072/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三歸五戒慈心厭離功德經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0072.xml
+    old_id: T01n0072
+hash: sha256:530c51ec05efaece410556c64b36a5e1e740505461953a616fa69bca4937cd83
