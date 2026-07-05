@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0072_000.yaml, hash: 'sha256:530c51ec05efaece410556c64b36a5e1e740505461953a616fa69bca4937cd83'}
-  - {seq: 1, filename: KR6a0072_001.yaml, hash: 'sha256:f2b5c228d49d015e5aaf20835c86d8adce6e1520694153f46d7b7955213fe6e3'}
+  - {seq: 1, filename: KR6a0072_001.yaml, hash: 'sha256:4ab3a9bf5a4c044c066e248597434687e944cb647eb17fea3592614265a752e5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6a0072_001.markers.yaml, hash: 'sha256:2e903e1cdf2d5e9f70641af15054ddbc45ac45834ffeae07a9d771f4da3c45e5'}
+  - {seq: 0, role: markers, filename: assets/KR6a0072_000.markers.yaml, hash: 'sha256:3bc1b2fcea295ce4f59f02cabcbd27daac5e3d0ee279ba252c66b9f92837e3b2'}
+  - {seq: 1, role: markers, filename: assets/KR6a0072_001.markers.yaml, hash: 'sha256:d3eb937377a8f3aa9b35662c8321819774534205c169f6b435c3a0c69ca76b25'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 佛說三歸五戒慈心厭離功德經
   type: juan
   level: 1
-hash: sha256:ea5b1f9332b79b70da9126f10a5608a83f9449b465c37c4e30bdc45200aacb78
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fed72f88cb32acb65abfa5b300d162cc96e04503563c9520ba949e380b6797e6
