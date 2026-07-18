@@ -27,7 +27,7 @@ assets:
   - {seq: 0, filename: KR6a0072_000.yaml, hash: 'sha256:530c51ec05efaece410556c64b36a5e1e740505461953a616fa69bca4937cd83'}
   - {seq: 1, filename: KR6a0072_001.yaml, hash: 'sha256:b2a83e40753aee22d2dbb787542d49d3c2ca70ce6b275209d26ba50f19cf1468'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0072_000.markers.yaml, hash: 'sha256:3bc1b2fcea295ce4f59f02cabcbd27daac5e3d0ee279ba252c66b9f92837e3b2'}
+  - {seq: 0, role: markers, filename: assets/KR6a0072_000.markers.yaml, hash: 'sha256:2eecf200b373d84a72184abf0b654728d53d5d92260f475c0fd33562fe380ecd'}
   - {seq: 1, role: markers, filename: assets/KR6a0072_001.markers.yaml, hash: 'sha256:37efa57a6b0f07193745246d9895bb2c6404d23cf81056410e3c4f14cf72275f'}
 table_of_contents:
 - ref:
@@ -40,7 +40,7 @@ table_of_contents:
   label: 佛說三歸五戒慈心厭離功德經
   type: juan
   level: 1
-hash: sha256:d4c2c88a2b9a78eafb461d3e8df029a9d044ce06959ec9f8dba976f259722b9e
+hash: sha256:eb0b2ca620da09d25d4fe24ac56a04dc9840df5259bbdef7abd9e05462b3f24c
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
